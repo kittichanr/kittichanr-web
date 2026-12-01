@@ -14,7 +14,7 @@
 		"tsc": "tsc --noEmit"
 	},
 	"dependencies": {
-		"@astrojs/sitemap": "^3.7.4",
+		"@astrojs/sitemap": "^3.7.6",
 		"@astrojs/tailwind": "^6.0.0",
 		"@astrojs/vercel": "^9.0.5",
 		"@iconify-json/carbon": "^1.2.22",
